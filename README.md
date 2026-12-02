@@ -36,7 +36,7 @@
 1. Клонируйте репозиторий:
 
 ```bash
-git clone <URL_вашего_репозитория>
+git clone <https://github.com/alsasha2009-lang/Student>
 cd StudentHelper
 ```
 
