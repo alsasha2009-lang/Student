@@ -97,6 +97,6 @@ cd StudentHelper
 
 ## Команда и распределение ролей
 
-* **Координатор требований и документации:** `<Имя Фамилия>` — `REQUIREMENTS.md`, `docs/decisions.md`, `TaskDetailScreen.kt`.
-* **Разработчик интерфейса и логики:** `<Имя Фамилия>` — каркас навигации (`MainActivity.kt`), `docs/model.md`, `TaskListScreen.kt`.
-* **Ответственный за качество и сборку:** `<Имя Фамилия>` — настройка репозитория, `README.md`, `docs/test-cases.md`, `docs/problems.md`, `CreateTaskScreen.kt`.
+* **Координатор требований и документации:** `Новосадов Александр, Малыгин Егор` — `REQUIREMENTS.md`, `docs/decisions.md`, `TaskDetailScreen.kt`.
+* **Разработчик интерфейса и логики:** `Делюкин Александр` — каркас навигации (`MainActivity.kt`), `docs/model.md`, `TaskListScreen.kt`.
+* **Ответственный за качество и сборку:** `Веселов Дмитрий` — настройка репозитория, `README.md`, `docs/test-cases.md`, `docs/problems.md`, `CreateTaskScreen.kt`.
