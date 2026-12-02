@@ -52,7 +52,7 @@ cd StudentHelper
 ## Структура репозитория
 
 ```text
-├── app/src/main/java/com/example/studenthelper/
+├── app
 │   ├── data/
 │   │   └── MockTasks.kt           # Набор тестовых задач и список предметов
 │   ├── model/
